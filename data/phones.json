@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Samsung Galaxy M15",
+    "brand": "samsung",
+    "price": 14999,
+    "specs": [
+      "Camera: 50MP Triple Camera",
+      "Battery: 6000mAh, 25W Charging",
+      "Display: 6.5-inch AMOLED, 90Hz",
+      "Processor: Dimensity 6100+"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy A15",
+    "brand": "samsung",
+    "price": 18999,
+    "specs": [
+      "Camera: 50MP + 5MP + 2MP",
+      "Battery: 5000mAh, 25W Charging",
+      "Display: 6.6-inch Super AMOLED",
+      "Processor: MediaTek Helio G99"
+    ]
+  },
+  {
+    "name": "Apple iPhone 13",
+    "brand": "apple",
+    "price": 58999,
+    "specs": [
+      "Camera: Dual 12MP System",
+      "Battery: 3227mAh, 20W Fast Charging",
+      "Display: 6.1-inch Super Retina XDR",
+      "Processor: A15 Bionic Chip"
+    ]
+  },
+  {
+    "name": "Apple iPhone 15",
+    "brand": "apple",
+    "price": 74999,
+    "specs": [
+      "Camera: 48MP Main + 12MP Ultra Wide",
+      "Battery: 3349mAh, USB-C Fast Charging",
+      "Display: 6.1-inch OLED Super Retina XDR",
+      "Processor: A16 Bionic"
+    ]
+  },
+  {
+    "name": "OnePlus Nord CE 3 Lite",
+    "brand": "oneplus",
+    "price": 19999,
+    "specs": [
+      "Camera: 108MP + 2MP + 2MP",
+      "Battery: 5000mAh, 67W SUPERVOOC",
+      "Display: 6.72-inch LCD, 120Hz",
+      "Processor: Snapdragon 695"
+    ]
+  },
+  {
+    "name": "Redmi Note 13 Pro",
+    "brand": "redmi",
+    "price": 22999,
+    "specs": [
+      "Camera: 200MP Triple Camera",
+      "Battery: 5100mAh, 67W Charging",
+      "Display: 6.67-inch AMOLED, 120Hz",
+      "Processor: Snapdragon 7s Gen 2"
+    ]
+  },
+  {
+    "name": "Vivo Y200",
+    "brand": "vivo",
+    "price": 18999,
+    "specs": [
+      "Camera: 64MP + 2MP",
+      "Battery: 4800mAh, 44W FlashCharge",
+      "Display: 6.67-inch AMOLED, 120Hz",
+      "Processor: Snapdragon 4 Gen 1"
+    ]
+  }
+]
